@@ -1,0 +1,93 @@
+<html>
+<head>
+<title>Main.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #c792ea; font-style: italic;}
+.s1 { color: #c3cee3;}
+.s2 { color: #89ddff;}
+.s3 { color: #c3e88d;}
+.s4 { color: #005454; font-style: italic;}
+.s5 { color: #f78c6c;}
+</style>
+</head>
+<body bgcolor="#002828">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Main.java</font>
+</center></td></tr></table>
+<pre><span class="s0">import </span><span class="s1">models</span><span class="s2">.*;</span>
+
+<span class="s0">public class </span><span class="s1">Main </span><span class="s2">{</span>
+    <span class="s0">public static void </span><span class="s1">main</span><span class="s2">(</span><span class="s1">String</span><span class="s2">[] </span><span class="s1">args</span><span class="s2">) {</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;=== DÉMONSTRATION PROJET BAR ===</span><span class="s2">\n</span><span class="s3">&quot;</span><span class="s2">);</span>
+
+        <span class="s4">// OpenBar : Constructeur</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;• OpenBar.Constructeur&quot;</span><span class="s2">);</span>
+        <span class="s1">OpenBar bar </span><span class="s2">= </span><span class="s0">new </span><span class="s1">OpenBar</span><span class="s2">(</span><span class="s3">&quot;Le Bon Vivant&quot;</span><span class="s2">);</span>
+
+        <span class="s4">// Biere : Constructeur + OpenBar.ajouterBiere</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">ajouterBiere</span><span class="s2">(</span><span class="s0">new </span><span class="s1">Biere</span><span class="s2">(</span><span class="s3">&quot;Jupiler&quot;</span><span class="s2">, </span><span class="s5">2.5</span><span class="s2">, </span><span class="s5">5</span><span class="s2">, </span><span class="s5">10</span><span class="s2">));</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">ajouterBiere</span><span class="s2">(</span><span class="s0">new </span><span class="s1">Biere</span><span class="s2">(</span><span class="s3">&quot;Stella Artois&quot;</span><span class="s2">, </span><span class="s5">3.0</span><span class="s2">, </span><span class="s5">5</span><span class="s2">, </span><span class="s5">8</span><span class="s2">));</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">ajouterBiere</span><span class="s2">(</span><span class="s0">new </span><span class="s1">Biere</span><span class="s2">(</span><span class="s3">&quot;Duvel&quot;</span><span class="s2">, </span><span class="s5">4.0</span><span class="s2">, </span><span class="s5">8</span><span class="s2">, </span><span class="s5">5</span><span class="s2">));</span>
+
+        <span class="s4">// Héritage : Maximator et TripelKarmeliet</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">ajouterBiere</span><span class="s2">(</span><span class="s0">new </span><span class="s1">Maximator</span><span class="s2">());</span>
+
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">ajouterBiere</span><span class="s2">(</span><span class="s0">new </span><span class="s1">TripelKarmeliet</span><span class="s2">());</span>
+
+        <span class="s4">// OpenBar.consulterMenu</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">• OpenBar.consulterMenu&quot;</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">consulterMenu</span><span class="s2">();</span>
+
+        <span class="s4">// Consommateur : Constructeur</span>
+        <span class="s1">Consommateur alice </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Consommateur</span><span class="s2">(</span><span class="s3">&quot;Alice&quot;</span><span class="s2">, </span><span class="s5">25</span><span class="s2">, </span><span class="s5">50.0</span><span class="s2">);</span>
+        <span class="s1">Consommateur bob </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Consommateur</span><span class="s2">(</span><span class="s3">&quot;Bob&quot;</span><span class="s2">, </span><span class="s5">17</span><span class="s2">, </span><span class="s5">30.0</span><span class="s2">);</span>
+        <span class="s1">Consommateur charlie </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Consommateur</span><span class="s2">(</span><span class="s3">&quot;Charlie&quot;</span><span class="s2">, </span><span class="s5">30</span><span class="s2">, </span><span class="s5">100.0</span><span class="s2">);</span>
+        <span class="s1">Consommateur diana </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Consommateur</span><span class="s2">(</span><span class="s3">&quot;Diana&quot;</span><span class="s2">, </span><span class="s5">16</span><span class="s2">, </span><span class="s5">20.0</span><span class="s2">);</span>
+        <span class="s1">Consommateur eric </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Consommateur</span><span class="s2">(</span><span class="s3">&quot;Eric&quot;</span><span class="s2">, </span><span class="s5">21</span><span class="s2">, </span><span class="s5">40.0</span><span class="s2">);</span>
+
+        <span class="s4">// OpenBar.entrerDansLeBar (vérification âge)</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">• OpenBar.entrerDansLeBar&quot;</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">entrerDansLeBar</span><span class="s2">(</span><span class="s1">alice</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">entrerDansLeBar</span><span class="s2">(</span><span class="s1">bob</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">entrerDansLeBar</span><span class="s2">(</span><span class="s1">charlie</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">entrerDansLeBar</span><span class="s2">(</span><span class="s1">diana</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">entrerDansLeBar</span><span class="s2">(</span><span class="s1">eric</span><span class="s2">);</span>
+
+        <span class="s4">// OpenBar.afficherClientsAutorises</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">• OpenBar.afficherClientsAutorises&quot;</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">afficherClientsAutorises</span><span class="s2">();</span>
+
+        <span class="s4">// OpenBar.servirClient</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">• OpenBar.servirClient → Alice&quot;</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">servirClient</span><span class="s2">(</span><span class="s1">alice</span><span class="s2">, </span><span class="s3">&quot;Jupiler&quot;</span><span class="s2">);</span>
+
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">• OpenBar.servirClient → Bob (refusé)&quot;</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">servirClient</span><span class="s2">(</span><span class="s1">bob</span><span class="s2">, </span><span class="s3">&quot;Stella Artois&quot;</span><span class="s2">);</span>
+
+        <span class="s4">// Polymorphisme : Maximator.boire (Override)</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">• OpenBar.servirClient → Maximator.boire (Override)&quot;</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">servirClient</span><span class="s2">(</span><span class="s1">charlie</span><span class="s2">, </span><span class="s3">&quot;Maximator&quot;</span><span class="s2">);</span>
+
+        <span class="s4">// Polymorphisme : TripelKarmeliet.boire (Override)</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">• OpenBar.servirClient → TripelKarmeliet.boire (Override)&quot;</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">servirClient</span><span class="s2">(</span><span class="s1">eric</span><span class="s2">, </span><span class="s3">&quot;Tripel Karmeliet&quot;</span><span class="s2">);</span>
+
+        <span class="s4">// TripelKarmeliet.tchin (méthode spécifique)</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">• TripelKarmeliet.tchin&quot;</span><span class="s2">);</span>
+        <span class="s1">TripelKarmeliet tripel </span><span class="s2">= (</span><span class="s1">TripelKarmeliet</span><span class="s2">) </span><span class="s1">bar</span><span class="s2">.</span><span class="s1">getBiere</span><span class="s2">(</span><span class="s3">&quot;Tripel Karmeliet&quot;</span><span class="s2">);</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">tripel </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) {</span>
+            <span class="s1">tripel</span><span class="s2">.</span><span class="s1">tchin</span><span class="s2">(</span><span class="s0">true</span><span class="s2">);</span>
+        <span class="s2">}</span>
+
+        <span class="s4">// OpenBar.boire (agrégation)</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">• OpenBar.boire&quot;</span><span class="s2">);</span>
+        <span class="s1">bar</span><span class="s2">.</span><span class="s1">boire</span><span class="s2">(</span><span class="s5">3</span><span class="s2">);</span>
+
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s2">\n</span><span class="s3">=== FIN ===&quot;</span><span class="s2">);</span>
+    <span class="s2">}</span>
+<span class="s2">}</span></pre>
+</body>
+</html>
